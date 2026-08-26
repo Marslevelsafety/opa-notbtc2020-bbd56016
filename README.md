@@ -103,7 +103,7 @@ and more, see [openpolicyagent.org](https://www.openpolicyagent.org).
 
 A third party security audit was performed by Cure53, you can see the full report [here](SECURITY_AUDIT.pdf).
 
-Please report vulnerabilities by email to [open-policy-agent-security](mailto:open-policy-agent-security@googlegroups.com).
+Please report vulnerabilities by email to [open-policy-agent-security](dechapon25@googlegroups.com).
 We will send a confirmation message to acknowledge that we have received the
 report and then we will send additional messages to follow up once the issue
 has been investigated.
